@@ -1,0 +1,79 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap');
+
+@font-face {
+  font-family: 'Gerbil';
+  src: local('Gerbil'), url('/Gerbil.woff2') format('woff2'), url('/Gerbil.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --yellow-border: #FFC250;
+  --purple-bg: #934CEC;
+  --pink-bg: #FFC2EA;
+  --green-bg: #D7EEDD;
+  --bg-color: #FFFFFF;
+  --text-color: #000000;
+  
+  --font-gerbil: 'Gerbil', 'Times New Roman', serif;
+  --font-satoshi: 'Satoshi', 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-satoshi);
+  overflow-x: hidden;
+  width: 100vw;
+}
+
+#root {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Polygons / Shapes Base Styles */
+.shape {
+  position: absolute;
+  z-index: -1;
+}
+
+.ellipse-purple {
+  width: 155.75px;
+  height: 155.75px;
+  background: var(--purple-bg);
+  border-radius: 50%;
+  /* From prompt: angle 60deg doesn't affect circle much, but kept for reference */
+}
+
+.polygon-pink {
+  width: 405px;
+  height: 137px;
+  background: var(--pink-bg);
+  border-radius: 100px;
+}
+
+.polygon-green {
+  width: 456px;
+  height: 109px;
+  background: var(--green-bg);
+  border-radius: 100px;
+}
